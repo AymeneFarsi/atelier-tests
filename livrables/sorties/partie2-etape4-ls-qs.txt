@@ -1,0 +1,9 @@
+atelier-tests@1.0.0 C:\Users\Lenovo\atelier-tests
++-- express@5.3.0
+| +-- body-parser@2.4.0
+| | `-- qs@6.17.1 deduped
+| `-- qs@6.17.1
+`-- supertest@7.3.2
+  `-- superagent@10.4.2
+    `-- qs@6.17.1 deduped
+

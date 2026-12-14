@@ -1,0 +1,4 @@
+﻿$ npm audit --omit=dev
+found 0 vulnerabilities
+
+# duree: 2.3 s | code retour: 0
