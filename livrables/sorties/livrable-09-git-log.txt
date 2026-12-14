@@ -1,0 +1,13 @@
+$ git log --oneline
+9bf9a51 test: ajoute les scenarios e2e de connexion
+b87e2d9 chore: declenche la pull request
+7f6b9f0 ci: ajoute le workflow de tests
+3b1b49a test: ajoute les tests d integration de l API users
+b8203ff test: atteint 80 % de couverture
+bcb609c test: ajoute les tests unitaires de la commande avec mock
+90527db feat: refuse un prix negatif dans le panier
+b5a872c test: ajoute les tests unitaires du panier
+d0ec353 chore: initialise le projet
+b39080b chore: reinitialise le projet selon le PDF
+f17320c chore: projet de base atelier-tests (tests unitaires et intégration)
+[exit code] 0

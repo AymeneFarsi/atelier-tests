@@ -1,0 +1,36 @@
+$ npm run test:unit
+
+> atelier-tests@1.0.0 test:unit
+> jest tests/unit --coverage
+
+[0m[7m[1m[31m FAIL [39m[22m[27m[0m [2mtests/unit/[22m[1mpanier.test.js[22m
+[1m[31m  [1m● [22m[1mtotal() › refuse un prix négatif[39m[22m
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoThrow[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected substring: [32m"Prix négatif"[39m
+
+    Received function did not throw
+
+[2m    [0m [90m 22 |[39m   test([32m'refuse un prix négatif'[39m[33m,[39m () [33m=>[39m {[22m
+[2m     [90m 23 |[39m     [36mconst[39m items [33m=[39m [{ prix[33m:[39m [33m-[39m[35m5[39m[33m,[39m qte[33m:[39m [35m1[39m }][33m;[39m[22m
+[2m    [31m[1m>[22m[2m[39m[90m 24 |[39m     expect(() [33m=>[39m total(items))[33m.[39mtoThrow([32m'Prix négatif'[39m)[33m;[39m[22m
+[2m     [90m    |[39m                                [31m[1m^[22m[2m[39m[22m
+[2m     [90m 25 |[39m   })[33m;[39m[22m
+[2m     [90m 26 |[39m })[33m;[39m[22m
+[2m     [90m 27 |[39m[0m[22m
+
+[2m      [2mat Object.toThrow ([22m[2m[0m[36mtests/unit/panier.test.js[39m[0m[2m:24:32)[22m[2m[22m
+
+-----------|---------|----------|---------|---------|-------------------
+File       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------|---------|----------|---------|---------|-------------------
+[32;1mAll files [0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[32;1m panier.js[0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+-----------|---------|----------|---------|---------|-------------------
+[1mTest Suites: [22m[1m[31m1 failed[39m[22m, 1 total
+[1mTests:       [22m[1m[31m1 failed[39m[22m, [1m[32m3 passed[39m[22m, 4 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        1.517 s
+[2mRan all test suites[22m[2m matching [22mtests/unit[2m.[22m
+[exit code] 1

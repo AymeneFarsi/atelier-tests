@@ -1,0 +1,4 @@
+$ docker compose ps
+NAME                 IMAGE                COMMAND                  SERVICE   CREATED         STATUS         PORTS
+atelier-tests-db-1   postgres:16-alpine   "docker-entrypoint.s…"   db        6 seconds ago   Up 5 seconds   0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp
+[exit code] 0

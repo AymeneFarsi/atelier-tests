@@ -1,0 +1,7 @@
+$ node -v & npm -v & docker --version & docker compose version & git --version
+v24.12.0
+11.11.0
+Docker version 29.10.1, build c48360f
+Docker Compose version v5.8.1
+git version 2.55.0.windows.5
+[exit code] 0

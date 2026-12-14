@@ -1,0 +1,17 @@
+$ npm i -D jest supertest @playwright/test
+
+up to date, audited 379 packages in 4s
+
+83 packages are looking for funding
+  run `npm fund` for details
+
+18 moderate severity vulnerabilities
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+[exit code] 0

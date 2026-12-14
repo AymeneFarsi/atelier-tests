@@ -1,0 +1,7 @@
+$ docker compose exec db psql -U test -d testdb -c "SELECT 1;"
+ ?column? 
+----------
+        1
+(1 row)
+
+[exit code] 0

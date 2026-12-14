@@ -1,0 +1,9 @@
+$ npx playwright test --headed
+
+[2mRunning [22m2[2m tests using [22m1[2m worker[22m
+
+  [32mok[39m [2m1 [22me2e\login.spec.js:3:1 › connexion réussie[2m (1.1s)[22m
+  [32mok[39m [2m2 [22me2e\login.spec.js:12:1 › connexion échouée[2m (459ms)[22m
+
+[32m  2 passed[39m[2m (6.0s)[22m
+[exit code] 0

@@ -1,0 +1,17 @@
+$ npm run test:unit
+
+> atelier-tests@1.0.0 test:unit
+> jest tests/unit --coverage
+
+-----------|---------|----------|---------|---------|-------------------
+File       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------|---------|----------|---------|---------|-------------------
+[32;1mAll files [0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[32;1m panier.js[0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+-----------|---------|----------|---------|---------|-------------------
+[1mTest Suites: [22m[1m[32m1 passed[39m[22m, 1 total
+[1mTests:       [22m[1m[32m1 passed[39m[22m, 1 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        7.435 s
+[2mRan all test suites[22m[2m matching [22mtests/unit[2m.[22m
+[exit code] 0
