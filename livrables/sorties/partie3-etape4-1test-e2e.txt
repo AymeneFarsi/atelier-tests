@@ -1,0 +1,12 @@
+$ npm run test:e2e
+
+> atelier-tests@1.0.0 test:e2e
+> playwright test
+
+
+[2mRunning [22m1[2m test using [22m1[2m worker[22m
+
+  [32mok[39m [2m1 [22me2e\login.spec.js:3:1 › connexion réussie[2m (555ms)[22m
+
+[32m  1 passed[39m[2m (2.5s)[22m
+[exit code] 0

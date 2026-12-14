@@ -1,0 +1,6 @@
+$ docker compose up -d --force-recreate
+ Container atelier-tests-db-1 Recreate 
+ Container atelier-tests-db-1 Recreated 
+ Container atelier-tests-db-1 Starting 
+ Container atelier-tests-db-1 Started 
+[exit code] 0

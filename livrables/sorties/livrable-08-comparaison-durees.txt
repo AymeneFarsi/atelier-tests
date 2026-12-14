@@ -1,0 +1,40 @@
+$ npm run test:unit & npm run test:int & npm run test:e2e
+
+> atelier-tests@1.0.0 test:unit
+> jest tests/unit --coverage
+
+-------------|---------|----------|---------|---------|-------------------
+File         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------|---------|----------|---------|---------|-------------------
+[32;1mAll files   [0m | [32;1m  93.75[0m | [32;1m     100[0m | [33;1m     75[0m | [32;1m  92.85[0m | [31;1m                 [0m 
+[32;1m commande.js[0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[33;1m mailer.js  [0m | [33;1m     50[0m | [32;1m     100[0m | [31;1m      0[0m | [33;1m     50[0m | [31;1m2                [0m 
+[32;1m panier.js  [0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+-------------|---------|----------|---------|---------|-------------------
+
+[1mTest Suites: [22m[1m[32m2 passed[39m[22m, 2 total
+[1mTests:       [22m[1m[32m6 passed[39m[22m, 6 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        1.023 s
+[2mRan all test suites[22m[2m matching [22mtests/unit[2m.[22m
+
+> atelier-tests@1.0.0 test:int
+> jest tests/integration --runInBand
+
+[1mTest Suites: [22m[1m[32m1 passed[39m[22m, 1 total
+[1mTests:       [22m[1m[32m4 passed[39m[22m, 4 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        1.694 s
+[2mRan all test suites[22m[2m matching [22mtests/integration[2m.[22m
+
+> atelier-tests@1.0.0 test:e2e
+> playwright test
+
+
+[2mRunning [22m2[2m tests using [22m1[2m worker[22m
+
+  [32mok[39m [2m1 [22me2e\login.spec.js:3:1 › connexion réussie[2m (536ms)[22m
+  [32mok[39m [2m2 [22me2e\login.spec.js:12:1 › connexion échouée[2m (445ms)[22m
+
+[32m  2 passed[39m[2m (3.2s)[22m
+[exit code] 0

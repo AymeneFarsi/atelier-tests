@@ -1,0 +1,4 @@
+$ docker compose up -d
+ Container atelier-tests-db-1 Starting 
+ Container atelier-tests-db-1 Started 
+[exit code] 0
