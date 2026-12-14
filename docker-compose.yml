@@ -6,4 +6,6 @@ services:
       POSTGRES_PASSWORD: test
       POSTGRES_DB: testdb
     ports:
-      - "5432:5432"
+      # Adaptation Windows : le port 5432 est deja pris par le service
+      # natif postgresql-x64-18 de la machine -> on publie en 5433.
+      - "5433:5432"
