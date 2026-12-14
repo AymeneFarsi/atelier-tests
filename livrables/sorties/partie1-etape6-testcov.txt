@@ -1,0 +1,27 @@
+﻿
+> atelier-tests@1.0.0 test:cov
+> jest --runInBand --coverage
+
+-------------|---------|----------|---------|---------|-------------------
+File         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------|---------|----------|---------|---------|-------------------
+All files    |    97.5 |      100 |   85.71 |   97.22 |                   
+ app.js      |     100 |      100 |     100 |     100 |                   
+ commande.js |     100 |      100 |     100 |     100 |                   
+ db.js       |     100 |      100 |     100 |     100 |                   
+ mailer.js   |      50 |      100 |       0 |      50 | 2                 
+ panier.js   |     100 |      100 |     100 |     100 |                   
+ utils.js    |     100 |      100 |     100 |     100 |                   
+-------------|---------|----------|---------|---------|-------------------
+node.exe : 
+Au caractère Ligne:1 : 1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\Lenovo\AppData\Roaming ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Test Suites: 4 passed, 4 total
+Tests:       16 passed, 16 total
+Snapshots:   0 total
+Time:        1.553 s, estimated 3 s
+Ran all test suites.

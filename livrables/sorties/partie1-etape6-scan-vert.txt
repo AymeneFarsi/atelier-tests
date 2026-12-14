@@ -1,0 +1,119 @@
+﻿23:40:46.435 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+23:40:46.440 INFO  Project root configuration file: /usr/src/sonar-project.properties
+23:40:46.460 INFO  SonarScanner CLI 8.5.0.16571
+23:40:46.466 INFO  Linux 6.18.58.1-microsoft-standard-WSL2 amd64
+23:40:47.814 INFO  Communicating with SonarQube Community Build 26.12.0.136340
+23:40:47.815 INFO  JRE provisioning: os[linux], arch[x86_64]
+23:40:56.418 INFO  Starting SonarScanner Engine...
+23:40:56.419 INFO  Java 21.0.13.1 Eclipse Adoptium (64-bit)
+23:40:57.674 INFO  Load global settings
+23:40:57.855 INFO  Load global settings (done) | time=181ms
+23:40:57.869 INFO  Server id: 303924D4-AaJ20mz5TIYY2sKbqEIJ
+23:40:58.358 INFO  Loading required plugins
+23:40:58.359 INFO  Load plugins index
+23:40:58.396 INFO  Load plugins index (done) | time=33ms
+23:40:58.396 INFO  Load/download plugins
+23:41:01.143 INFO  Load/download plugins (done) | time=2747ms
+23:41:01.542 INFO  Load project settings for component key: 'atelier-tests'
+23:41:01.566 INFO  Load project settings for component key: 'atelier-tests' (done) | time=23ms
+23:41:01.589 INFO  Process project properties
+23:41:02.119 INFO  Process project properties (done) | time=530ms
+23:41:02.132 INFO  Project key: atelier-tests
+23:41:02.132 INFO  Base dir: /usr/src
+23:41:02.133 INFO  Working dir: /tmp/.scannerwork
+23:41:02.221 INFO  Load quality profiles
+23:41:02.275 INFO  Load quality profiles (done) | time=53ms
+23:41:02.320 INFO  Load active rules
+23:41:02.596 INFO  Load active rules (done) | time=277ms
+23:41:02.610 INFO  Load analysis cache
+23:41:02.632 INFO  Load analysis cache (3.8 kB) | time=22ms
+23:41:02.778 INFO  Preprocessing files...
+23:41:03.064 INFO  1 language detected in 11 preprocessed files (done) | time=286ms
+23:41:03.065 INFO  0 files ignored because of inclusion/exclusion patterns
+23:41:03.066 INFO  0 files ignored because of scm ignore settings
+23:41:03.068 INFO  Loading plugins for detected languages
+23:41:03.069 INFO  Load/download plugins
+23:41:12.391 INFO  Load/download plugins (done) | time=9322ms
+23:41:12.558 INFO  Load project repositories
+23:41:12.700 INFO  Load project repositories (done) | time=141ms
+23:41:12.745 INFO  Indexing files...
+23:41:12.745 INFO  Project configuration:
+23:41:12.749 INFO    Excluded sources: tests/**
+23:41:12.750 INFO    Included tests: tests/**
+23:41:12.751 INFO    Excluded sources for coverage: src/server.js, src/mailer.js
+23:41:12.811 INFO  11 files indexed (done) | time=66ms
+23:41:12.813 INFO  Quality profile for js: Sonar way core
+23:41:12.830 INFO  ------------- Run sensors on module atelier-tests
+23:41:12.909 INFO  Load metrics repository
+23:41:12.942 INFO  Load metrics repository (done) | time=33ms
+23:41:13.486 INFO  Reflections took 117 ms to scan 1 urls, producing 30 keys and 313 values
+23:41:13.658 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+23:41:13.665 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=6ms
+23:41:13.666 INFO  Sensor IaC hadolint report Sensor [iac]
+23:41:13.667 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+23:41:13.667 INFO  Sensor Java Config Sensor [iac]
+23:41:13.668 INFO  There are no files to be analyzed for the Java language
+23:41:13.669 INFO  Sensor Java Config Sensor [iac] (done) | time=1ms
+23:41:13.669 INFO  Sensor IaC Docker Sensor [iac]
+23:41:13.673 INFO  There are no files to be analyzed for the Docker language
+23:41:13.673 INFO  Sensor IaC Docker Sensor [iac] (done) | time=5ms
+23:41:13.674 INFO  Sensor HTML [web]
+23:41:13.687 INFO  Sensor HTML [web] (done) | time=13ms
+23:41:13.688 INFO  Sensor JavaScript/TypeScript Coverage [javascript]
+23:41:13.690 INFO  Analysing [/usr/src/coverage/lcov.info]
+23:41:13.791 INFO  Sensor JavaScript/TypeScript Coverage [javascript] (done) | time=104ms
+23:41:13.791 INFO  Sensor TextAndSecretsSensor [text]
+23:41:13.820 INFO  Available processors: 8
+23:41:13.821 INFO  Using 8 threads for analysis.
+23:41:14.241 INFO  Start fetching files for the text and secrets analysis
+23:41:14.254 INFO  Using Git CLI to retrieve dirty files
+23:41:14.271 WARN  Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+23:41:14.272 INFO  Starting the text and secrets analysis
+23:41:14.275 INFO  11 source files to be analyzed for the text and secrets analysis
+23:41:14.328 INFO  11/11 source files have been analyzed for the text and secrets analysis
+23:41:14.332 INFO  Sensor TextAndSecretsSensor [text] (done) | time=541ms
+23:41:14.337 INFO  ------------- Run sensors on project
+23:41:14.724 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+23:41:15.222 INFO  Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+23:41:15.223 INFO  Deploy location /opt/sonar-scanner/.sonar/js/node-runtime, tagetRuntime: /opt/sonar-scanner/.sonar/js/node-runtime/node,  version: /opt/sonar-scanner/.sonar/js/node-runtime/version.txt
+23:41:18.879 INFO  Using embedded Node.js runtime.
+23:41:18.880 INFO  Using Node.js executable: '/opt/sonar-scanner/.sonar/js/node-runtime/node'.
+23:41:23.994 INFO  Memory configuration: OS (7743 MB), Node.js (2240 MB).
+23:41:24.019 INFO  gRPC analyze-project server listening on 127.0.0.1:38701
+23:41:24.366 INFO  Plugin version: [14.6.0.46571]
+23:41:30.147 INFO  Found 0 tsconfig.json file(s): []
+23:41:32.404 INFO  11 source files to be analyzed
+23:41:32.405 INFO  Analyzing 11 file(s) using default options [lib: lib.esnext.d.ts, lib.dom.d.ts]
+23:41:32.405 INFO  11/11 source files have been analyzed
+23:41:32.419 INFO  Hit the cache for 0 out of 11
+23:41:32.420 INFO  Miss the cache for 11 out of 11: ANALYSIS_MODE_INELIGIBLE [11/11]
+23:41:32.421 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=17696ms
+23:41:32.422 INFO  Sensor IaC Project Sensor [iac]
+23:41:32.424 INFO  Sensor IaC Project Sensor [iac] (done) | time=3ms
+23:41:32.425 INFO  Sensor Zero Coverage Sensor
+23:41:32.425 INFO  Sensor Zero Coverage Sensor (done) | time=0ms
+23:41:32.425 INFO  ------------- Gather SCA dependencies on project
+23:41:32.431 INFO  Dependency analysis skipped
+23:41:32.438 INFO  SCM Publisher SCM provider for this project is: git
+23:41:32.439 INFO  SCM Publisher 2 source files to be analyzed
+23:41:32.547 WARN  Thread[#67,ForkJoinPool.commonPool-worker-1,5,main]: got smaller file timestamp on /usr/src (C:\), /usr/src/.git: 2026-12-14T23:41:32Z < 2026-12-14T23:41:32.511456Z. Aborting measurement at resolution PT0.488544S.
+23:41:33.017 INFO  SCM Publisher 0/2 source files have been analyzed (done) | time=577ms
+23:41:33.017 WARN  Missing blame information for the following files:
+23:41:33.018 WARN    * tests/unit/utils.test.js
+23:41:33.018 WARN    * src/utils.js
+23:41:33.019 WARN  This may lead to missing/broken features in SonarQube
+23:41:33.024 INFO  CPD Executor 6 files had no CPD blocks
+23:41:33.024 INFO  CPD Executor Calculating CPD for 1 file
+23:41:33.032 INFO  CPD Executor CPD calculation finished (done) | time=7ms
+23:41:33.086 INFO  SCM revision ID '7f6b9f0875b56052f15af82073fadc59e01c03a4'
+23:41:33.236 INFO  Analysis report generated in 195ms, dir size=163.1 kB
+23:41:33.281 INFO  Analysis report compressed in 45ms, zip size=36.5 kB
+23:41:33.386 INFO  Analysis report uploaded in 105ms
+23:41:33.388 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://host.docker.internal:9000/dashboard?id=atelier-tests
+23:41:33.389 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+23:41:33.389 INFO  More about the report processing at http://host.docker.internal:9000/api/ce/task?id=9941d64e-046d-4769-a36c-af04c24a6b92
+23:41:33.592 INFO  Analysis total time: 37.109 s
+23:41:33.597 INFO  SonarScanner Engine completed successfully
+23:41:33.639 INFO  EXECUTION SUCCESS
+23:41:33.640 INFO  Total time: 47.209s
+# duree totale test:cov + scan: 52.4 s | code retour test:cov: 0 | code retour scan: 0

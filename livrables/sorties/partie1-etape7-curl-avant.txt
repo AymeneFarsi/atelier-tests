@@ -1,0 +1,20 @@
+﻿curl.exe :   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+Au caractère Ligne:1 : 152
++ ... ds 3; $out = curl.exe -I http://localhost:3000/users/abc 2>&1; $out | ...
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  % Total    % ...  Time  Current:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0    24    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 24
+ETag: W/"18-MS5YphykQUG7pT2AH0G94PqX5u0"
+Date: Mon, 14 Dec 2026 23:08:18 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

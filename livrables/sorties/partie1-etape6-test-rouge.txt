@@ -1,0 +1,40 @@
+$ npm run test:unit
+
+> atelier-tests@1.0.0 test:unit
+> jest tests/unit --coverage
+
+[0m[7m[1m[31m FAIL [39m[22m[27m[0m [2mtests/unit/[22m[1mutils.test.js[22m
+[1m[31m  [1m● [22m[1mgenererToken() › retourne 32 caractères hexadécimaux[39m[22m
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/^[0-9a-f]{32}$/[39m
+    Received string:  [31m"suvwkgkrwz"[39m
+
+[2m    [0m [90m 14 |[39m describe([32m'genererToken()'[39m[33m,[39m () [33m=>[39m {[22m
+[2m     [90m 15 |[39m   test([32m'retourne 32 caractères hexadécimaux'[39m[33m,[39m () [33m=>[39m {[22m
+[2m    [31m[1m>[22m[2m[39m[90m 16 |[39m     expect(genererToken())[33m.[39mtoMatch([35m/^[0-9a-f]{32}$/[39m)[33m;[39m[22m
+[2m     [90m    |[39m                            [31m[1m^[22m[2m[39m[22m
+[2m     [90m 17 |[39m   })[33m;[39m[22m
+[2m     [90m 18 |[39m[22m
+[2m     [90m 19 |[39m   test([32m'deux appels donnent deux jetons différents'[39m[33m,[39m () [33m=>[39m {[0m[22m
+
+[2m      [2mat Object.toMatch ([22m[2m[0m[36mtests/unit/utils.test.js[39m[0m[2m:16:28)[22m[2m[22m
+
+-------------|---------|----------|---------|---------|-------------------
+File         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------|---------|----------|---------|---------|-------------------
+[33;1mAll files   [0m | [33;1m  63.88[0m | [33;1m      50[0m | [33;1m   62.5[0m | [33;1m  61.76[0m | [31;1m                 [0m 
+[32;1m commande.js[0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[33;1m mailer.js  [0m | [33;1m     50[0m | [32;1m     100[0m | [31;1m      0[0m | [33;1m     50[0m | [31;1m2                [0m 
+[32;1m panier.js  [0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[31;1m utils.js   [0m | [31;1m     40[0m | [31;1m    37.5[0m | [33;1m     50[0m | [31;1m     40[0m | [31;1m18-35            [0m 
+-------------|---------|----------|---------|---------|-------------------
+
+[1mTest Suites: [22m[1m[31m1 failed[39m[22m, [1m[32m2 passed[39m[22m, 3 total
+[1mTests:       [22m[1m[31m1 failed[39m[22m, [1m[32m11 passed[39m[22m, 12 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        1.35 s
+[2mRan all test suites[22m[2m matching [22mtests/unit[2m.[22m
+
+[exit code] 1

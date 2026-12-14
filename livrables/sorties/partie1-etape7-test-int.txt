@@ -1,0 +1,12 @@
+`$ npm run test:int
+
+> atelier-tests@1.0.0 test:int
+> jest tests/integration --runInBand
+
+[1mTest Suites: [22m[1m[32m1 passed[39m[22m, 1 total
+[1mTests:       [22m[1m[32m5 passed[39m[22m, 5 total
+[1mSnapshots:   [22m0 total
+[1mTime:[22m        1.648 s
+[2mRan all test suites[22m[2m matching [22mtests/integration[2m.[22m
+
+[exit code] 0
