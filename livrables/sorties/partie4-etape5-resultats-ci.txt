@@ -1,0 +1,48 @@
+﻿Resultats reels de la CI GitHub Actions (API GitHub publique)
+================================================================
+
+run 49428970334 | CI | event=push | branche=test/dependance-vulnerable | commit=0776f59 | status=completed | conclusion=success
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49428970334
+  - unit: success (15 s)
+  - sca: success (18 s)
+  - integration: skipped (-1 s)
+  - image-scan: success (23 s)
+
+run 49428519015 | CI | event=push | branche=test/dependance-vulnerable | commit=925538f | status=completed | conclusion=failure
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49428519015
+  - unit: success (13 s)
+  - sca: failure (12 s)
+      ETAPE ECHOUEE: Run npm audit --audit-level=high
+  - integration: skipped (0 s)
+  - image-scan: failure (33 s)
+      ETAPE ECHOUEE: Scanner l'image avec Trivy
+
+run 49427882264 | CI | event=pull_request | branche=atelier2 | commit=5d6a48d | status=completed | conclusion=success
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49427882264
+  - unit: success (10 s)
+  - sca: success (11 s)
+  - integration: success (22 s)
+  - image-scan: success (36 s)
+
+run 49427874135 | CI | event=push | branche=atelier2 | commit=5d6a48d | status=completed | conclusion=success
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49427874135
+  - sca: success (8 s)
+  - unit: success (13 s)
+  - integration: skipped (-1 s)
+  - image-scan: success (24 s)
+
+run 49427332957 | CI | event=pull_request | branche=atelier2 | commit=51b27ff | status=completed | conclusion=failure
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49427332957
+  - sca: success (10 s)
+  - integration: success (20 s)
+  - unit: success (19 s)
+  - image-scan: failure (30 s)
+      ETAPE ECHOUEE: Scanner l'image avec Trivy
+
+run 49427271372 | CI | event=push | branche=atelier2 | commit=51b27ff | status=completed | conclusion=failure
+  url: https://github.com/AymeneFarsi/atelier-tests/actions/runs/49427271372
+  - sca: success (13 s)
+  - unit: success (16 s)
+  - integration: skipped (0 s)
+  - image-scan: failure (23 s)
+      ETAPE ECHOUEE: Scanner l'image avec Trivy
