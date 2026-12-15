@@ -1,0 +1,18 @@
+﻿$ docker run --rm -d -p 3000:3000 --name app-durci --add-host=host.docker.internal:host-gateway -e DATABASE_URL=postgres://test:test@host.docker.internal:5433/testdb atelier-app:1.0
+adee1dc1e189af90ca17e8fe3e62c3ded4eda45c3179392c1d2d58d09089a944
+$ curl.exe -i http://localhost:3000/users/1
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Content-Length: 22
+ETag: W/"16-QS/DBI4pePL6+a3T9IP9skRHL/4"
+Date: Tue, 15 Dec 2026 00:06:09 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"nom":"Alice"}
+$ docker exec app-durci whoami
+node
+$ docker inspect app-durci --format "{{.Config.User}}"
+node
+$ docker inspect app-durci --format "{{.State.Health.Status}}"
+healthy

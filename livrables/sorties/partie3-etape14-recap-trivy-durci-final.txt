@@ -1,0 +1,12 @@
+﻿$ trivy image --exit-code 1 --severity HIGH,CRITICAL --ignore-unfixed atelier-app:1.0
+(extrait du rapport reel - lignes de synthese)
+
+Report Summary
+│ atelier-app:1.0 (alpine 3.25.0)                       │  alpine  │        0        │    -    │
+│ app/node_modules/express/package.json                 │ node-pkg │        0        │    -    │
+│ app/package.json                                      │ node-pkg │        0        │    -    │
+
+Nombre de paquets node-pkg analyses: 82 (tous a 0)
+Aucune ligne "Total:" dans le rapport = 0 vulnerabilite HIGH/CRITICAL
+
+# duree a chaud: 4.8 s | code retour: 0

@@ -1,0 +1,10 @@
+﻿$ trivy image --severity HIGH,CRITICAL --ignore-unfixed atelier-app:naif
+(extrait du rapport reel - lignes de synthese)
+
+atelier-app:naif (debian 10.13)
+Total: 239 (HIGH: 228, CRITICAL: 11)
+Node.js (node-pkg)
+Total: 48 (HIGH: 47, CRITICAL: 1)
+
+# duree (1er lancement, base a telecharger): 109.5 s | code retour: 0
+# duree a chaud: 1.9 s

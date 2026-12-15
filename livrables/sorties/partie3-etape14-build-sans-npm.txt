@@ -1,0 +1,66 @@
+﻿docker : #0 building with "desktop-linux" instance using docker driver
+Au caractère Ligne:1 : 206
++ ... topwatch]::StartNew(); docker build -t atelier-app:1.0 . 2>&1 | Out-F ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.03kB done
+#1 DONE 0.0s
+
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:22-alpine
+#3 DONE 0.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 122B done
+#4 DONE 0.0s
+
+#5 [deps 1/4] FROM 
+docker.io/library/node:22-alpine@sha256:2dcba0c1231f6aeb65339ab6c76a46f4c1e5f697de5a48243abdcbf50edbc498
+#5 resolve docker.io/library/node:22-alpine@sha256:2dcba0c1231f6aeb65339ab6c76a46f4c1e5f697de5a48243abdcbf50edbc498 
+0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 318B done
+#6 DONE 0.0s
+
+#7 [deps 3/4] COPY package.json package-lock.json ./
+#7 CACHED
+
+#8 [deps 4/4] RUN npm ci --omit=dev
+#8 CACHED
+
+#9 [runtime 4/6] COPY package.json package-lock.json ./
+#9 CACHED
+
+#10 [deps 2/4] WORKDIR /app
+#10 CACHED
+
+#11 [runtime 3/6] COPY --from=deps /app/node_modules ./node_modules
+#11 CACHED
+
+#12 [runtime 5/6] COPY src ./src
+#12 CACHED
+
+#13 [runtime 6/6] RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack   && rm -f 
+/usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
+#13 DONE 0.7s
+
+#14 exporting to image
+#14 exporting layers 0.1s done
+#14 exporting manifest sha256:084d49476faa2eb33697685a8291d4279e977ab075f6d9c64e00e2b362772f0c 0.0s done
+#14 exporting config sha256:bc4f9d7e70d6a62d0a5c08da099122b86c3993a1167f3542d36f4f67bc7f4168 0.0s done
+#14 exporting attestation manifest sha256:f1f532a35994329cbe77d7737f10ecd8de774a552e3f9bb31869d0fb2810638d 0.0s done
+#14 exporting manifest list sha256:247ae2742880046179e9c20ad140a96d46f249f8affe0723fd8602985965604e 0.0s done
+#14 naming to docker.io/library/atelier-app:1.0
+#14 naming to docker.io/library/atelier-app:1.0 done
+#14 unpacking to docker.io/library/atelier-app:1.0 0.0s done
+#14 DONE 0.3s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/2yr34hv81ai6fcu74vok8x206

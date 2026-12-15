@@ -1,0 +1,35 @@
+Releve des durees mesurees sur ce poste (Atelier 2)
+===================================================
+
+1) SonarQube (docker sonarsource/sonar-scanner-cli)
+   $ npm run test:cov                -> 5.9 s   (code retour 0)
+   Scan de reference                 -> Total time: 54.470 s  (analyse: 40.540 s)
+   Scan rouge (utils.js defectueux)  -> Total time: 56.486 s  (analyse: 45.744 s)
+   Scan vert (apres correction)      -> Total time: 47.209 s  (analyse: 37.109 s)
+   Scan final (apres hotspot)        -> Total time: 47.188 s  (analyse: 36.981 s)
+   (source: livrables/sorties/partie1-etape*-scan*.txt)
+
+2) npm audit (SCA)
+   $ npm audit (reference, 18 moderate Jest)  -> 5.5 s  (code retour 1)
+   $ npm audit (avec lodash 4.17.15)          -> 2.8 s  (code retour 1)
+   $ npm audit --audit-level=high (lodash)    -> 2.8 s  (code retour 1)
+   $ npm audit --audit-level=high (apres)     -> 2.6 s  (code retour 0)
+   $ npm audit (apres, 18 moderate Jest)      -> 2.4 s  (code retour 1)
+   $ npm audit --omit=dev (production)        -> 2.3 s  (code retour 0)
+   (source: livrables/sorties/partie2-etape*.txt)
+
+3) Trivy (aquasec/trivy:latest, cache a chaud sauf mention)
+   $ trivy image ... atelier-app:naif          -> 109.5 s au 1er lancement
+                                                 (dont ~74 s de telechargement
+                                                  de la base de vulnerabilites)
+   $ trivy image ... atelier-app:naif (chaud)  -> 1.9 s   (code retour 0)
+   $ trivy image --exit-code 1 ... :1.0 (v1)  -> 6.2 s   (code retour 1)
+   $ trivy image --exit-code 1 ... :1.0 (final)-> 4.8 s   (code retour 0)
+   $ trivy config . (Dockerfile naif)          -> 128.6 s (1er lancement, checks)
+   $ trivy config . (Dockerfile durci)         -> 98.6 s
+   $ trivy fs --scanners vuln,secret .        -> 74.4 s  (code retour 0)
+   (source: livrables/sorties/partie3-etape*.txt)
+
+4) Tests (Jest)
+   $ npm run test:unit  -> 12 tests / 3 fichiers, 2.543 s
+   $ npm run test:int   -> 5 tests / 1 fichier, 4.438 s

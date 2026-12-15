@@ -1,0 +1,32 @@
+$ docker compose up -d
+ a79a05ee84d5 Extracting 18B
+ a79a05ee84d5 Extracting 18B
+ a79a05ee84d5 Extracting 18B
+ a79a05ee84d5 Extracting 18B
+ a79a05ee84d5 Extracting 19B
+ a79a05ee84d5 Extracting 19B
+ a79a05ee84d5 Extracting 19B
+ a79a05ee84d5 Extracting 19B
+ a79a05ee84d5 Extracting 19B
+ c182204fdb3d Pull complete 0B
+ a79a05ee84d5 Pull complete 0B
+ 4f4fb700ef54 Pull complete 0B
+ Image sonarqube:community Pulled 
+ Container atelier-tests-db-1 Running 
+ Volume atelier-tests_sonar_data Creating 
+ Volume atelier-tests_sonar_extensions Creating 
+ Volume atelier-tests_sonar_db Creating 
+ Volume atelier-tests_sonar_logs Creating 
+ Volume atelier-tests_sonar_db Created 
+ Container atelier-tests-sonar-db-1 Creating 
+ Volume atelier-tests_sonar_data Created 
+ Volume atelier-tests_sonar_extensions Created 
+ Volume atelier-tests_sonar_logs Created 
+ Container atelier-tests-sonar-db-1 Created 
+ Container atelier-tests-sonarqube-1 Creating 
+ Container atelier-tests-sonarqube-1 Created 
+ Container atelier-tests-sonar-db-1 Starting 
+ Container atelier-tests-sonar-db-1 Started 
+ Container atelier-tests-sonarqube-1 Starting 
+ Container atelier-tests-sonarqube-1 Started 
+[exit code] 0
