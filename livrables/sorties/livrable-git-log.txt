@@ -1,0 +1,31 @@
+﻿$ git log --oneline
+020aa7f docs: ajoute les captures de la CI et les durees mesurees
+5d6a48d feat: retire npm et corepack de l image finale pour passer le scan Trivy au vert
+51b27ff ci: ajoute l analyse des dependances et le scan de l image
+03374f6 feat: durcit l image Docker (multi-stage, utilisateur non root, healthcheck)
+d0ea7c5 feat: ajoute le Dockerfile naif et son scan Trivy
+f085778 chore(deps): ajoute la configuration Dependabot et les sorties npm audit
+2031318 docs: ajoute les captures et sorties de la partie SonarQube
+91e465b fix: masque l entete X-Powered-By et ajoute le test d integration
+427a3a9 feat: ajoute utils.js teste et corrige les defauts releves par SonarQube
+cbd0364 ci: ajoute SonarQube et la configuration d'analyse
+7f6b9f0 ci: ajoute le workflow de tests
+3b1b49a test: ajoute les tests d integration de l API users
+b8203ff test: atteint 80 % de couverture
+bcb609c test: ajoute les tests unitaires de la commande avec mock
+90527db feat: refuse un prix negatif dans le panier
+b5a872c test: ajoute les tests unitaires du panier
+d0ec353 chore: initialise le projet
+b39080b chore: reinitialise le projet selon le PDF
+f17320c chore: projet de base atelier-tests (tests unitaires et intégration)
+
+$ git branch -a
+* atelier2
+  feature/verifie-ci
+  main
+  test/dependance-vulnerable
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/atelier2
+  remotes/origin/feature/verifie-ci
+  remotes/origin/main
+  remotes/origin/test/dependance-vulnerable
