@@ -1,0 +1,12 @@
+﻿$ trivy image --exit-code 1 --severity HIGH,CRITICAL --ignore-unfixed atelier-app:1.0
+(extrait du rapport reel - lignes de synthese)
+
+Systeme d exploitation de l image:
+│ atelier-app:1.0 (alpine 3.25.0)                                                  │  alpine  │        0        │    -    │
+
+Dependances de l application (app/node_modules): 0 vulnerabilite
+
+Node.js (node-pkg) - npm embarque dans l image de base:
+Total: 35 (HIGH: 34, CRITICAL: 1)
+
+# duree a chaud: 6.2 s | code retour: 1
