@@ -1,0 +1,425 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 130B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:16
+#2 ...
+
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:16
+#2 DONE 1.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 122B done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/node:16@sha256:f77a1aef2da8d83e45ec990f45df50f1a286c5fe8bbfb8c6e4246c6389705c0b
+#5 resolve docker.io/library/node:16@sha256:f77a1aef2da8d83e45ec990f45df50f1a286c5fe8bbfb8c6e4246c6389705c0b 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 3.57MB 0.2s done
+#6 DONE 0.2s
+
+#7 [2/4] WORKDIR /app
+#7 CACHED
+
+#8 [3/4] COPY . .
+#8 DONE 0.1s
+
+#9 [4/4] RUN npm install
+#9 1.839 npm WARN EBADENGINE Unsupported engine {
+#9 1.839 npm WARN EBADENGINE   package: '@jest/console@30.5.2',
+#9 1.840 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.840 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.841 npm WARN EBADENGINE }
+#9 1.842 npm WARN EBADENGINE Unsupported engine {
+#9 1.843 npm WARN EBADENGINE   package: '@jest/core@30.5.2',
+#9 1.843 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.843 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.843 npm WARN EBADENGINE }
+#9 1.845 npm WARN EBADENGINE Unsupported engine {
+#9 1.845 npm WARN EBADENGINE   package: '@jest/diff-sequences@30.5.0',
+#9 1.845 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.845 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.845 npm WARN EBADENGINE }
+#9 1.846 npm WARN EBADENGINE Unsupported engine {
+#9 1.846 npm WARN EBADENGINE   package: '@jest/environment@30.5.2',
+#9 1.847 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.852 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.853 npm WARN EBADENGINE }
+#9 1.858 npm WARN EBADENGINE Unsupported engine {
+#9 1.858 npm WARN EBADENGINE   package: '@jest/expect@30.5.2',
+#9 1.858 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.858 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.858 npm WARN EBADENGINE }
+#9 1.859 npm WARN EBADENGINE Unsupported engine {
+#9 1.859 npm WARN EBADENGINE   package: '@jest/expect-utils@30.5.2',
+#9 1.859 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.859 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.859 npm WARN EBADENGINE }
+#9 1.860 npm WARN EBADENGINE Unsupported engine {
+#9 1.860 npm WARN EBADENGINE   package: '@jest/fake-timers@30.5.2',
+#9 1.860 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.860 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.861 npm WARN EBADENGINE }
+#9 1.866 npm WARN EBADENGINE Unsupported engine {
+#9 1.866 npm WARN EBADENGINE   package: '@jest/get-type@30.5.0',
+#9 1.866 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.866 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.866 npm WARN EBADENGINE }
+#9 1.867 npm WARN EBADENGINE Unsupported engine {
+#9 1.867 npm WARN EBADENGINE   package: '@jest/globals@30.5.2',
+#9 1.867 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.867 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.867 npm WARN EBADENGINE }
+#9 1.868 npm WARN EBADENGINE Unsupported engine {
+#9 1.868 npm WARN EBADENGINE   package: '@jest/pattern@30.5.0',
+#9 1.868 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.868 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.868 npm WARN EBADENGINE }
+#9 1.869 npm WARN EBADENGINE Unsupported engine {
+#9 1.869 npm WARN EBADENGINE   package: '@jest/reporters@30.5.2',
+#9 1.869 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.869 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.869 npm WARN EBADENGINE }
+#9 1.870 npm WARN EBADENGINE Unsupported engine {
+#9 1.870 npm WARN EBADENGINE   package: '@jest/schemas@30.5.0',
+#9 1.870 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.870 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.870 npm WARN EBADENGINE }
+#9 1.871 npm WARN EBADENGINE Unsupported engine {
+#9 1.871 npm WARN EBADENGINE   package: '@jest/snapshot-utils@30.5.1',
+#9 1.877 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.877 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.877 npm WARN EBADENGINE }
+#9 1.878 npm WARN EBADENGINE Unsupported engine {
+#9 1.878 npm WARN EBADENGINE   package: '@jest/source-map@30.5.2',
+#9 1.878 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.879 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.879 npm WARN EBADENGINE }
+#9 1.879 npm WARN EBADENGINE Unsupported engine {
+#9 1.879 npm WARN EBADENGINE   package: '@jest/test-result@30.5.2',
+#9 1.880 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.880 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.880 npm WARN EBADENGINE }
+#9 1.884 npm WARN EBADENGINE Unsupported engine {
+#9 1.884 npm WARN EBADENGINE   package: '@jest/test-sequencer@30.5.2',
+#9 1.884 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.884 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.884 npm WARN EBADENGINE }
+#9 1.884 npm WARN EBADENGINE Unsupported engine {
+#9 1.884 npm WARN EBADENGINE   package: '@jest/transform@30.5.2',
+#9 1.884 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.884 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.884 npm WARN EBADENGINE }
+#9 1.884 npm WARN EBADENGINE Unsupported engine {
+#9 1.884 npm WARN EBADENGINE   package: '@jest/types@30.5.1',
+#9 1.884 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.884 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.884 npm WARN EBADENGINE }
+#9 1.884 npm WARN EBADENGINE Unsupported engine {
+#9 1.884 npm WARN EBADENGINE   package: '@playwright/test@1.66.0',
+#9 1.884 npm WARN EBADENGINE   required: { node: '>=20' },
+#9 1.884 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.884 npm WARN EBADENGINE }
+#9 1.885 npm WARN EBADENGINE Unsupported engine {
+#9 1.885 npm WARN EBADENGINE   package: 'babel-jest@30.5.2',
+#9 1.888 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.888 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.888 npm WARN EBADENGINE }
+#9 1.888 npm WARN EBADENGINE Unsupported engine {
+#9 1.888 npm WARN EBADENGINE   package: 'babel-plugin-istanbul@8.0.2',
+#9 1.888 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.888 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.888 npm WARN EBADENGINE }
+#9 1.888 npm WARN EBADENGINE Unsupported engine {
+#9 1.888 npm WARN EBADENGINE   package: 'babel-plugin-jest-hoist@30.5.0',
+#9 1.888 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.888 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.888 npm WARN EBADENGINE }
+#9 1.888 npm WARN EBADENGINE Unsupported engine {
+#9 1.888 npm WARN EBADENGINE   package: 'babel-preset-jest@30.5.0',
+#9 1.888 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.888 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.888 npm WARN EBADENGINE }
+#9 1.889 npm WARN EBADENGINE Unsupported engine {
+#9 1.889 npm WARN EBADENGINE   package: 'balanced-match@4.0.4',
+#9 1.889 npm WARN EBADENGINE   required: { node: '18 || 20 || >=22' },
+#9 1.889 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.889 npm WARN EBADENGINE }
+#9 1.901 npm WARN EBADENGINE Unsupported engine {
+#9 1.901 npm WARN EBADENGINE   package: 'body-parser@2.4.0',
+#9 1.901 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.901 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.901 npm WARN EBADENGINE }
+#9 1.901 npm WARN EBADENGINE Unsupported engine {
+#9 1.901 npm WARN EBADENGINE   package: 'brace-expansion@5.1.2',
+#9 1.902 npm WARN EBADENGINE   required: { node: '20 || >=22' },
+#9 1.902 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.902 npm WARN EBADENGINE }
+#9 1.903 npm WARN EBADENGINE Unsupported engine {
+#9 1.903 npm WARN EBADENGINE   package: 'content-disposition@2.0.1',
+#9 1.903 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.903 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.903 npm WARN EBADENGINE }
+#9 1.904 npm WARN EBADENGINE Unsupported engine {
+#9 1.904 npm WARN EBADENGINE   package: 'content-type@2.1.0',
+#9 1.904 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.904 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.904 npm WARN EBADENGINE }
+#9 1.913 npm WARN EBADENGINE Unsupported engine {
+#9 1.913 npm WARN EBADENGINE   package: 'expect@30.5.2',
+#9 1.918 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.918 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.918 npm WARN EBADENGINE }
+#9 1.918 npm WARN EBADENGINE Unsupported engine {
+#9 1.918 npm WARN EBADENGINE   package: 'express@5.3.0',
+#9 1.918 npm WARN EBADENGINE   required: { node: '>= 18' },
+#9 1.918 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.918 npm WARN EBADENGINE }
+#9 1.918 npm WARN EBADENGINE Unsupported engine {
+#9 1.918 npm WARN EBADENGINE   package: 'finalhandler@2.1.1',
+#9 1.918 npm WARN EBADENGINE   required: { node: '>= 18.0.0' },
+#9 1.918 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.918 npm WARN EBADENGINE }
+#9 1.920 npm WARN EBADENGINE Unsupported engine {
+#9 1.920 npm WARN EBADENGINE   package: 'glob@13.0.7',
+#9 1.920 npm WARN EBADENGINE   required: { node: '18 || 20 || >=22' },
+#9 1.920 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.920 npm WARN EBADENGINE }
+#9 1.922 npm WARN EBADENGINE Unsupported engine {
+#9 1.922 npm WARN EBADENGINE   package: 'jest@30.5.2',
+#9 1.922 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.922 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.922 npm WARN EBADENGINE }
+#9 1.923 npm WARN EBADENGINE Unsupported engine {
+#9 1.923 npm WARN EBADENGINE   package: 'jest-changed-files@30.5.1',
+#9 1.923 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.923 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.923 npm WARN EBADENGINE }
+#9 1.924 npm WARN EBADENGINE Unsupported engine {
+#9 1.924 npm WARN EBADENGINE   package: 'jest-circus@30.5.2',
+#9 1.924 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.924 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.924 npm WARN EBADENGINE }
+#9 1.925 npm WARN EBADENGINE Unsupported engine {
+#9 1.925 npm WARN EBADENGINE   package: 'jest-cli@30.5.2',
+#9 1.925 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.933 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.933 npm WARN EBADENGINE }
+#9 1.935 npm WARN EBADENGINE Unsupported engine {
+#9 1.935 npm WARN EBADENGINE   package: 'jest-config@30.5.2',
+#9 1.935 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.935 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.935 npm WARN EBADENGINE }
+#9 1.936 npm WARN EBADENGINE Unsupported engine {
+#9 1.936 npm WARN EBADENGINE   package: 'jest-diff@30.5.2',
+#9 1.936 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.936 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.936 npm WARN EBADENGINE }
+#9 1.937 npm WARN EBADENGINE Unsupported engine {
+#9 1.937 npm WARN EBADENGINE   package: 'jest-docblock@30.5.0',
+#9 1.937 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.937 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.938 npm WARN EBADENGINE }
+#9 1.938 npm WARN EBADENGINE Unsupported engine {
+#9 1.938 npm WARN EBADENGINE   package: 'jest-each@30.5.2',
+#9 1.938 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.939 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.939 npm WARN EBADENGINE }
+#9 1.939 npm WARN EBADENGINE Unsupported engine {
+#9 1.939 npm WARN EBADENGINE   package: 'jest-environment-node@30.5.2',
+#9 1.939 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.940 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.940 npm WARN EBADENGINE }
+#9 1.940 npm WARN EBADENGINE Unsupported engine {
+#9 1.940 npm WARN EBADENGINE   package: 'jest-haste-map@30.5.1',
+#9 1.941 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.941 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.941 npm WARN EBADENGINE }
+#9 1.941 npm WARN EBADENGINE Unsupported engine {
+#9 1.941 npm WARN EBADENGINE   package: 'jest-leak-detector@30.5.1',
+#9 1.941 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.941 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.942 npm WARN EBADENGINE }
+#9 1.942 npm WARN EBADENGINE Unsupported engine {
+#9 1.942 npm WARN EBADENGINE   package: 'jest-matcher-utils@30.5.2',
+#9 1.942 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.942 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.942 npm WARN EBADENGINE }
+#9 1.943 npm WARN EBADENGINE Unsupported engine {
+#9 1.943 npm WARN EBADENGINE   package: 'jest-message-util@30.5.1',
+#9 1.943 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.943 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.943 npm WARN EBADENGINE }
+#9 1.944 npm WARN EBADENGINE Unsupported engine {
+#9 1.944 npm WARN EBADENGINE   package: 'jest-mock@30.5.2',
+#9 1.944 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.944 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.967 npm WARN EBADENGINE }
+#9 1.973 npm WARN EBADENGINE Unsupported engine {
+#9 1.973 npm WARN EBADENGINE   package: 'jest-regex-util@30.5.0',
+#9 1.973 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.973 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.973 npm WARN EBADENGINE }
+#9 1.974 npm WARN EBADENGINE Unsupported engine {
+#9 1.974 npm WARN EBADENGINE   package: 'jest-resolve@30.5.1',
+#9 1.974 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.974 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.974 npm WARN EBADENGINE }
+#9 1.974 npm WARN EBADENGINE Unsupported engine {
+#9 1.974 npm WARN EBADENGINE   package: 'jest-resolve-dependencies@30.5.2',
+#9 1.974 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.975 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.975 npm WARN EBADENGINE }
+#9 1.975 npm WARN EBADENGINE Unsupported engine {
+#9 1.975 npm WARN EBADENGINE   package: 'jest-runner@30.5.2',
+#9 1.975 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.975 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.976 npm WARN EBADENGINE }
+#9 1.976 npm WARN EBADENGINE Unsupported engine {
+#9 1.976 npm WARN EBADENGINE   package: 'jest-runtime@30.5.2',
+#9 1.976 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.976 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.976 npm WARN EBADENGINE }
+#9 1.977 npm WARN EBADENGINE Unsupported engine {
+#9 1.977 npm WARN EBADENGINE   package: 'jest-snapshot@30.5.2',
+#9 1.977 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.977 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.978 npm WARN EBADENGINE }
+#9 1.978 npm WARN EBADENGINE Unsupported engine {
+#9 1.978 npm WARN EBADENGINE   package: 'jest-util@30.5.1',
+#9 1.978 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.979 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.979 npm WARN EBADENGINE }
+#9 1.979 npm WARN EBADENGINE Unsupported engine {
+#9 1.979 npm WARN EBADENGINE   package: 'jest-validate@30.5.1',
+#9 1.979 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.980 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.980 npm WARN EBADENGINE }
+#9 1.980 npm WARN EBADENGINE Unsupported engine {
+#9 1.980 npm WARN EBADENGINE   package: 'jest-watcher@30.5.2',
+#9 1.980 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.981 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.981 npm WARN EBADENGINE }
+#9 1.981 npm WARN EBADENGINE Unsupported engine {
+#9 1.981 npm WARN EBADENGINE   package: 'jest-worker@30.5.1',
+#9 1.982 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 1.982 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.982 npm WARN EBADENGINE }
+#9 1.993 npm WARN EBADENGINE Unsupported engine {
+#9 1.993 npm WARN EBADENGINE   package: 'merge-descriptors@2.0.0',
+#9 1.993 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.993 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.993 npm WARN EBADENGINE }
+#9 1.995 npm WARN EBADENGINE Unsupported engine {
+#9 1.995 npm WARN EBADENGINE   package: 'mime-types@3.0.2',
+#9 1.995 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.995 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.995 npm WARN EBADENGINE }
+#9 1.996 npm WARN EBADENGINE Unsupported engine {
+#9 1.996 npm WARN EBADENGINE   package: 'minimatch@10.2.6',
+#9 1.996 npm WARN EBADENGINE   required: { node: '18 || 20 || >=22' },
+#9 1.996 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 1.996 npm WARN EBADENGINE }
+#9 1.997 npm WARN EBADENGINE Unsupported engine {
+#9 1.997 npm WARN EBADENGINE   package: 'negotiator@1.1.0',
+#9 1.997 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 1.997 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.005 npm WARN EBADENGINE }
+#9 2.015 npm WARN EBADENGINE Unsupported engine {
+#9 2.015 npm WARN EBADENGINE   package: 'node-releases@2.0.67',
+#9 2.015 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 2.015 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.015 npm WARN EBADENGINE }
+#9 2.015 npm WARN EBADENGINE Unsupported engine {
+#9 2.015 npm WARN EBADENGINE   package: 'path-scurry@2.0.2',
+#9 2.015 npm WARN EBADENGINE   required: { node: '18 || 20 || >=22' },
+#9 2.015 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.015 npm WARN EBADENGINE }
+#9 2.015 npm WARN EBADENGINE Unsupported engine {
+#9 2.015 npm WARN EBADENGINE   package: 'lru-cache@11.5.4',
+#9 2.015 npm WARN EBADENGINE   required: { node: '20 || >=22' },
+#9 2.015 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.015 npm WARN EBADENGINE }
+#9 2.015 npm WARN EBADENGINE Unsupported engine {
+#9 2.015 npm WARN EBADENGINE   package: 'playwright@1.66.0',
+#9 2.015 npm WARN EBADENGINE   required: { node: '>=20' },
+#9 2.015 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.015 npm WARN EBADENGINE }
+#9 2.015 npm WARN EBADENGINE Unsupported engine {
+#9 2.015 npm WARN EBADENGINE   package: 'playwright-core@1.66.0',
+#9 2.015 npm WARN EBADENGINE   required: { node: '>=20' },
+#9 2.016 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.016 npm WARN EBADENGINE }
+#9 2.017 npm WARN EBADENGINE Unsupported engine {
+#9 2.017 npm WARN EBADENGINE   package: 'pretty-format@30.5.1',
+#9 2.017 npm WARN EBADENGINE   required: { node: '^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0' },
+#9 2.017 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.017 npm WARN EBADENGINE }
+#9 2.019 npm WARN EBADENGINE Unsupported engine {
+#9 2.019 npm WARN EBADENGINE   package: 'router@2.3.0',
+#9 2.019 npm WARN EBADENGINE   required: { node: '>= 18' },
+#9 2.019 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.019 npm WARN EBADENGINE }
+#9 2.019 npm WARN EBADENGINE Unsupported engine {
+#9 2.019 npm WARN EBADENGINE   package: 'send@1.2.1',
+#9 2.019 npm WARN EBADENGINE   required: { node: '>= 18' },
+#9 2.019 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.019 npm WARN EBADENGINE }
+#9 2.020 npm WARN EBADENGINE Unsupported engine {
+#9 2.020 npm WARN EBADENGINE   package: 'serve-static@2.2.1',
+#9 2.020 npm WARN EBADENGINE   required: { node: '>= 18' },
+#9 2.020 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.020 npm WARN EBADENGINE }
+#9 2.033 npm WARN EBADENGINE Unsupported engine {
+#9 2.033 npm WARN EBADENGINE   package: 'test-exclude@7.0.2',
+#9 2.033 npm WARN EBADENGINE   required: { node: '>=18' },
+#9 2.033 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.033 npm WARN EBADENGINE }
+#9 2.035 npm WARN EBADENGINE Unsupported engine {
+#9 2.035 npm WARN EBADENGINE   package: 'type-is@2.1.0',
+#9 2.035 npm WARN EBADENGINE   required: { node: '>= 18' },
+#9 2.035 npm WARN EBADENGINE   current: { node: 'v16.20.2', npm: '8.19.4' }
+#9 2.035 npm WARN EBADENGINE }
+#9 12.17 npm WARN deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+#9 16.66 
+#9 16.66 added 380 packages, and audited 381 packages in 15s
+#9 16.66 
+#9 16.66 84 packages are looking for funding
+#9 16.66   run `npm fund` for details
+#9 16.73 
+#9 16.73 18 moderate severity vulnerabilities
+#9 16.73 
+#9 16.73 To address issues that do not require attention, run:
+#9 16.73   npm audit fix
+#9 16.73 
+#9 16.73 To address all issues (including breaking changes), run:
+#9 16.73   npm audit fix --force
+#9 16.73 
+#9 16.73 Run `npm audit` for details.
+#9 16.74 npm notice 
+#9 16.74 npm notice New major version of npm available! 8.19.4 -> 12.2.3
+#9 16.74 npm notice Changelog: <https://github.com/npm/cli/releases/tag/v12.2.3>
+#9 16.74 npm notice Run `npm install -g npm@12.2.3` to update!
+#9 16.74 npm notice 
+#9 DONE 17.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 6.0s done
+#10 exporting manifest sha256:d0ecc686f626e3dee9f12aad3d1e4adabf9d928dd7cf76f9eed26d09a6e705f1 0.0s done
+#10 exporting config sha256:d9d93ef61c3059123862469c3b10e98fdf42313ec9c1521d75c9c902ad1749bb 0.0s done
+#10 exporting attestation manifest sha256:aa419247c58b2936796a6f4535a7231396156141f859c30243566e26a884cfca 0.0s done
+#10 exporting manifest list sha256:d53ce4809ca297c71cf76c3b4cebcf5d9500b057012a18c9645fb851799316e2 0.0s done
+#10 naming to docker.io/library/atelier-app:naif done
+#10 unpacking to docker.io/library/atelier-app:naif
+#10 unpacking to docker.io/library/atelier-app:naif 4.4s done
+#10 DONE 10.6s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/1m1p59jjtfkv73hxsny9zem42
