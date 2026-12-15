@@ -12,6 +12,11 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY package.json package-lock.json ./
 COPY src ./src
 
+# On retire npm et corepack du stade final : inutiles a l execution et
+# ils portent des vulnerabilites (35 HIGH/CRITICAL detectees par Trivy).
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+  && rm -f /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack
+
 # Utilisateur non root (node est deja cree dans l image officielle)
 USER node
 

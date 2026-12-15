@@ -18,8 +18,10 @@ $ docker inspect app-durci --format "{{.State.Health.Status}}"
 healthy
 
 --- Trivy (extraits des rapports reels) ---
-naif   : OS debian 10.13  -> Total: 239 (HIGH: 228, CRITICAL: 11)
-         node-pkg         -> Total: 48 (HIGH: 47, CRITICAL: 1)   = 287 au total
-durcie : OS alpine 3.25.0 -> 0
-         node-pkg         -> Total: 35 (HIGH: 34, CRITICAL: 1)   = 35 au total
-         dont 0 dans app/node_modules (dependances de l application)
+naif          : OS debian 10.13  -> Total: 239 (HIGH: 228, CRITICAL: 11)
+                node-pkg         -> Total: 48 (HIGH: 47, CRITICAL: 1)   = 287
+durci (v1)    : OS alpine 3.25.0 -> 0
+                node-pkg         -> Total: 35 (HIGH: 34, CRITICAL: 1)   = 35
+                (npm embarque dans l image de base)
+durci (final) : OS alpine 3.25.0 -> 0   +   82 paquets node-pkg -> 0   = 0
+                (npm et corepack retires de l image finale)
